@@ -1,7 +1,7 @@
 # MerHouse
 
-> **Live:** [merhouse-354e7.web.app](https://merhouse-354e7.web.app) [![Firebase Hosting](https://img.shields.io/badge/Firebase-Hosting-FFCA28?logo=firebase&logoColor=black)](https://merhouse-354e7.web.app)
-> **Backend:** [m7mdhbkr-merhouse-backend.hf.space](https://m7mdhbkr-merhouse-backend.hf.space) [![Hugging Face Spaces](https://img.shields.io/badge/Hugging_Face-Spaces-FFD21E?logo=huggingface&logoColor=black)](https://m7mdhbkr-merhouse-backend.hf.space)
+> **Deployment targets — not a service guarantee:** [frontend](https://merhouse-354e7.web.app) · [backend](https://m7mdhbkr-merhouse-backend.hf.space)
+> **Last probe, 30 November 2026:** frontend HTTP 200; backend health HTTP 200 (`{"status":"UP"}`); backend root and `/api/health` 403 from the security filter. The 21–23 November backend 503s were never explained and availability is not monitored, so **"live"** and **"deployed and working"** are not claimed. See [V17-RE-EVALUATION.md](docs/refactor/V17-RE-EVALUATION.md).
 > **CI:** [![Quality Gate](https://github.com/Mr-Wolv/MerHouseSuite_Bakr101_2026/actions/workflows/merhouse-quality-gate.yml/badge.svg)](https://github.com/Mr-Wolv/MerHouseSuite_Bakr101_2026/actions/workflows/merhouse-quality-gate.yml)
 
 MerHouse is a B2B fulfillment coordination system for merchants and warehouse providers.
